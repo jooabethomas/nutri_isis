@@ -1,0 +1,170 @@
+
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+}
+
+/* Layout principal */
+
+body {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Menu lateral */
+
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background-color: #ffffff;
+    padding: 25px;
+}
+
+/* Logo / Nome da aplicação */
+
+.sidebar h2 {
+    font-size: 24px;
+    color: #333333;
+    margin-bottom: 40px;
+}
+
+/* Itens do menu */
+
+.menu p {
+    font-size: 15px;
+    color: #555555;
+    padding: 12px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.menu p:hover {
+    background-color: #f0f2f5;
+    color: #222222;
+    border-radius: 8px;
+}
+
+/* Conteúdo principal */
+
+.conteudo-principal {
+    flex: 1;
+    padding: 40px;
+}
+
+/* Cabeçalho da conversa */
+
+.cabecalho-conversa {
+    margin-bottom: 40px;
+}
+
+.cabecalho-conversa h1 {
+    font-size: 28px;
+    color: #333333;
+    margin-bottom: 12px;
+}
+
+.cabecalho-conversa p {
+    font-size: 16px;
+    color: #777777;
+}
+
+/* Área de conversa */
+
+.area-conversa {
+    width: 100%;
+    max-width: 900px;
+}
+
+/* Histórico de mensagens */
+
+.historico-mensagens {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Mensagem da Isis */
+
+.mensagem-isis {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 70%;
+}
+
+.mensagem-isis h3 {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.mensagem-isis p {
+    font-size: 15px;
+    color: #555555;
+}
+
+/* Mensagem do usuário */
+
+.mensagem-usuario {
+    background-color: #e8edff;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 70%;
+    align-self: flex-end;
+}
+
+.mensagem-usuario p {
+    font-size: 15px;
+    color: #333333;
+}
+
+/* Campo de mensagem */
+
+.campo-mensagem {
+    margin-top: 30px;
+    width: 100%;
+}
+
+.campo-mensagem form {
+    display: flex;
+    gap: 10px;
+}
+
+.campo-mensagem input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+.campo-mensagem button {
+    padding: 15px 25px;
+    background-color: #5b67e8;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.campo-mensagem button:hover {
+    background-color: #4652cf;
+}
+
+/* Efeito ao clicar no campo de mensagem */
+
+.campo-mensagem input:focus {
+    border-color: #5b67e8;
+}
+
+
