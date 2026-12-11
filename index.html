@@ -13,68 +13,121 @@
 <body>
 
     <!-- Menu lateral -->
-    <div class="sidebar">
+ 
+<aside class="sidebar">
 
-    <h2>Isis AI</h2>
-
-    <div class="menu">
-        <p>Conversas</p>
-        <p>Minhas refeições</p>
-        <p>Evolução</p>
-        <p>Plano alimentar</p>
-        <p>Meu perfil</p>
+    <!-- Logo -->
+    <div class="logo-isis">
+        <span>✓</span>
+        <h2>Isis AI</h2>
     </div>
 
-</div>
+    <!-- Botão nova conversa -->
+    <button class="nova-conversa" type="button">
+        + Nova conversa
+    </button>
+
+    <!-- Menu -->
+    <div class="menu">
+
+        <p class="titulo-menu">MENU</p>
+
+        <div class="item-menu ativo">
+            <span>⊖</span>
+            <p>Conversas</p>
+        </div>
+
+        <div class="item-menu">
+            <span>▣</span>
+            <p>Minhas refeições</p>
+        </div>
+
+    </div>
+
+    <!-- Conta -->
+    <div class="minha-conta">
+        <span>U</span>
+        <div>
+            <h4>Minha conta</h4>
+            <p>Plano pessoal</p>
+        </div>
+    </div>
+
+</aside>
+
 
     <!-- Conteúdo principal -->
     
 <main class="conteudo-principal">
 
    
-<div class="cabecalho-conversa">
 
-    <h1>Olá! Como posso ajudar você hoje?</h1>
+<header class="cabecalho-conversa">
 
-    <p>
-        Sou a Isis, sua assistente nutricional.
-        Vamos cuidar da sua alimentação juntos?
-    </p>
+    <div class="titulo-cabecalho">
+        <h1>Assistente nutricional</h1>
+        <p>Sua companheira para uma alimentação saudável</p>
+    </div>
 
-</div>
+    <div class="status-isis">
+        <span></span>
+        <p>Isis está disponível</p>
+    </div>
+
+</header>
+
 
 
     
 
 <div class="area-conversa">
 
-    <div class="historico-mensagens">
+  
+<section class="apresentacao-isis">
 
-        <!-- Mensagem da Isis -->
-        <div class="mensagem-isis">
-            <h3>Isis AI</h3>
-            <p>Olá! Sou a Isis, sua assistente nutricional. Como posso ajudar você hoje?</p>
-        </div>
+    <!-- Ícone da Isis -->
+    <div class="icone-isis">
+        <span>✓</span>
+    </div>
 
-        <!-- Mensagem do usuário -->
-        <div class="mensagem-usuario">
-            <p>Quero melhorar minha alimentação.</p>
-        </div>
+    <!-- Apresentação -->
+    <h2>Olá! Eu sou a Isis</h2>
+
+    <p>
+        Sua assistente nutricional inteligente.
+        Estou aqui para ajudar você a cuidar da sua alimentação,
+        alcançar seus objetivos e ter uma vida mais saudável.
+    </p>
+
+</section>
+
 
     </div>
 
     <!-- Campo de mensagem -->
-    <div class="campo-mensagem">
+    
+<!-- Campo de mensagem -->
 
-        <form>
-            <input type="text" placeholder="Digite sua mensagem...">
+<div class="campo-mensagem">
 
-            <button type="submit">
-                Enviar
-            </button>
-        </form>
+    <form>
+        <input 
+            type="text" 
+            placeholder="Pergunte qualquer coisa sobre sua alimentação..."
+        >
 
-    </div>
+        <button type="submit" aria-label="Enviar mensagem">
+            ➤
+        </button>
+    </form>
+
+    <p class="aviso-mensagem">
+        A Isis pode cometer erros. Consulte um profissional de saúde
+        para orientações nutricionais personalizadas.
+    </p>
+
+</div>
+
 
 </div>
 

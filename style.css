@@ -21,20 +21,129 @@ body {
 
 /* Menu lateral */
 
+
+/* Menu lateral */
+
 .sidebar {
     width: 260px;
     min-height: 100vh;
-    background-color: #ffffff;
+    background-color: #123D32;
     padding: 25px;
+    display: flex;
+    flex-direction: column;
+    color: #ffffff;
 }
 
-/* Logo / Nome da aplicação */
+/* Logo Isis AI */
 
-.sidebar h2 {
-    font-size: 24px;
-    color: #333333;
+.logo-isis {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     margin-bottom: 40px;
 }
+
+.logo-isis span {
+    width: 35px;
+    height: 35px;
+    background-color: #D9F99D;
+    color: #123D32;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.logo-isis h2 {
+    font-size: 22px;
+    color: #ffffff;
+}
+
+/* Botão nova conversa */
+
+.nova-conversa {
+    width: 100%;
+    padding: 13px;
+    background-color: #D9F99D;
+    color: #123D32;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 35px;
+}
+
+/* Menu */
+
+.titulo-menu {
+    font-size: 11px;
+    color: #A7BDB5;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+/* Itens do menu */
+
+.item-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #DCE8E2;
+}
+
+.item-menu p {
+    font-size: 14px;
+}
+
+.item-menu.ativo {
+    background-color: #285648;
+    color: #D9F99D;
+}
+
+.item-menu:hover {
+    background-color: #285648;
+}
+
+/* Minha conta */
+
+.minha-conta {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 20px;
+    border-top: 1px solid #42685B;
+}
+
+.minha-conta > span {
+    width: 38px;
+    height: 38px;
+    background-color: #D9F99D;
+    color: #123D32;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.minha-conta h4 {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.minha-conta p {
+    font-size: 12px;
+    color: #A7BDB5;
+    margin-top: 4px;
+}
+
 
 /* Itens do menu */
 
@@ -61,27 +170,97 @@ body {
 
 /* Cabeçalho da conversa */
 
+
+/* Cabeçalho da conversa */
+
 .cabecalho-conversa {
-    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 22px 30px;
+    border-bottom: 1px solid #eeeeee;
+    margin-bottom: 0;
 }
 
-.cabecalho-conversa h1 {
+.titulo-cabecalho h1 {
+    font-size: 22px;
+    color: #263D35;
+    margin-bottom: 6px;
+}
+
+.titulo-cabecalho p {
+    font-size: 13px;
+    color: #888888;
+}
+
+/* Apresentação central da Isis */
+
+.apresentacao-isis {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 65px 20px 45px;
+}
+
+/* Ícone da Isis */
+
+.icone-isis {
+    width: 75px;
+    height: 75px;
+    background-color: #E5F2E9;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.icone-isis span {
+    font-size: 35px;
+    font-weight: bold;
+    color: #285648;
+}
+
+/* Título */
+
+.apresentacao-isis h2 {
     font-size: 28px;
-    color: #333333;
-    margin-bottom: 12px;
+    color: #263D35;
+    margin-bottom: 15px;
 }
 
-.cabecalho-conversa p {
-    font-size: 16px;
+/* Texto */
+
+.apresentacao-isis p {
+    max-width: 520px;
+    font-size: 15px;
+    line-height: 1.7;
     color: #777777;
 }
 
-/* Área de conversa */
 
-.area-conversa {
-    width: 100%;
-    max-width: 900px;
+/* Status da Isis */
+
+.status-isis {
+    display: flex;
+    align-items: center;
+    gap: 8px;
 }
+
+.status-isis span {
+    width: 9px;
+    height: 9px;
+    background-color: #22C55E;
+    border-radius: 50%;
+}
+
+.status-isis p {
+    font-size: 13px;
+    color: #555555;
+}
+
 
 /* Histórico de mensagens */
 
@@ -128,43 +307,104 @@ body {
 
 /* Campo de mensagem */
 
+.
+/* Campo de mensagem */
+
 .campo-mensagem {
-    margin-top: 30px;
     width: 100%;
+    max-width: 850px;
+    margin: 45px auto 0;
 }
+
+/* Caixa de digitação */
 
 .campo-mensagem form {
     display: flex;
-    gap: 10px;
+    align-items: center;
+    gap: 12px;
+    background-color: #ffffff;
+    border: 1px solid #E2E8E4;
+    border-radius: 16px;
+    padding: 10px 12px 10px 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
 }
+
+/* Input */
 
 .campo-mensagem input {
     flex: 1;
-    padding: 15px;
-    border: 1px solid #dddddd;
-    border-radius: 10px;
-    font-size: 15px;
+    border: none;
     outline: none;
+    padding: 12px 0;
+    font-size: 14px;
+    background: transparent;
+    color: #333333;
 }
 
+.campo-mensagem input::placeholder {
+    color: #999999;
+}
+
+/* Botão enviar */
+
 .campo-mensagem button {
-    padding: 15px 25px;
-    background-color: #5b67e8;
-    color: #ffffff;
+    width: 42px;
+    height: 42px;
     border: none;
-    border-radius: 10px;
-    font-size: 15px;
+    border-radius: 50%;
+    background-color: #285648;
+    color: #ffffff;
+    font-size: 19px;
     cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
 }
 
 .campo-mensagem button:hover {
-    background-color: #4652cf;
+    background-color: #123D32;
 }
+
+/* Aviso abaixo do campo */
+
+.aviso-mensagem {
+    text-align: center;
+    color: #999999;
+    font-size: 11px;
+    margin-top: 14px;
+    line-height: 1.5;
+}
+
 
 /* Efeito ao clicar no campo de mensagem */
 
 .campo-mensagem input:focus {
     border-color: #5b67e8;
+}
+
+/* Adaptação para celulares */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 180px;
+        padding: 15px;
+    }
+
+    .conteudo-principal {
+        padding: 20px;
+    }
+
+    .cabecalho-conversa h1 {
+        font-size: 22px;
+    }
+
+    .mensagem-isis,
+    .mensagem-usuario {
+        max-width: 100%;
+    }
+
 }
 
 
