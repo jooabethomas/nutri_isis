@@ -163,9 +163,16 @@ body {
 
 /* Conteúdo principal */
 
+/* Conteúdo principal */
+
 .conteudo-principal {
     flex: 1;
-    padding: 40px;
+    min-width: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #F8FAF9;
+    padding: 0;
 }
 
 /* Cabeçalho da conversa */
@@ -196,14 +203,17 @@ body {
 
 /* Apresentação central da Isis */
 
+/* Apresentação central da Isis */
+
 .apresentacao-isis {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 65px 20px 45px;
+    flex: 1;
+    padding: 40px 20px 20px;
 }
-
 /* Ícone da Isis */
 
 .icone-isis {
@@ -313,7 +323,8 @@ body {
 .campo-mensagem {
     width: 100%;
     max-width: 850px;
-    margin: 45px auto 0;
+    margin: 0 auto 25px;
+    padding: 0 20px;
 }
 
 /* Caixa de digitação */
@@ -385,24 +396,92 @@ body {
 
 /* Adaptação para celulares */
 
+/* Adaptação para tablets e celulares */
+
 @media (max-width: 768px) {
 
     .sidebar {
-        width: 180px;
-        padding: 15px;
+        width: 210px;
+        padding: 18px;
     }
 
     .conteudo-principal {
-        padding: 20px;
+        width: calc(100% - 210px);
     }
 
-    .cabecalho-conversa h1 {
-        font-size: 22px;
+    .cabecalho-conversa {
+        padding: 18px;
     }
 
-    .mensagem-isis,
-    .mensagem-usuario {
-        max-width: 100%;
+    .titulo-cabecalho h1 {
+        font-size: 18px;
+    }
+
+    .titulo-cabecalho p {
+        font-size: 12px;
+    }
+
+    .status-isis p {
+        font-size: 11px;
+    }
+
+    .apresentacao-isis {
+        padding: 30px 15px;
+    }
+
+    .apresentacao-isis h2 {
+        font-size: 24px;
+    }
+
+    .campo-mensagem {
+        padding: 0 15px;
+    }
+
+}
+
+/* Adaptação para celulares menores */
+
+@media (max-width: 550px) {
+
+    .sidebar {
+        width: 70px;
+        padding: 15px 8px;
+    }
+
+    .logo-isis {
+        justify-content: center;
+    }
+
+    .logo-isis h2,
+    .nova-conversa,
+    .titulo-menu,
+    .item-menu p,
+    .minha-conta div {
+        display: none;
+    }
+
+    .item-menu {
+        justify-content: center;
+        padding: 12px 5px;
+    }
+
+    .minha-conta {
+        justify-content: center;
+    }
+
+    .conteudo-principal {
+        width: calc(100% - 70px);
+    }
+
+    .cabecalho-conversa {
+        padding: 15px 12px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .apresentacao-isis p {
+        font-size: 13px;
     }
 
 }
